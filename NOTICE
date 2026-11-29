@@ -1,0 +1,39 @@
+NOTICE
+
+This entry (MIT, see LICENSE) is a Rubik's Cube solver for make.fun's
+rubiks-cube-solver-01-run-20261129. Its driver, the multi-view search strategy (three axis
+relabellings x direct/inverse cube), the relabelling/inverse code and the solution verification in
+main.ts are original work for this entry.
+
+It reuses, under their MIT licence, the kit's two-phase solver files:
+
+cube.mjs and twophase.mjs — Herbert Kociemba's two-phase algorithm as cubejs 1.3.2 implements it
+(https://github.com/ldez/cubejs), as shipped in the competition kit's baselines/two-phase/:
+  licence    MIT
+  copyright  Copyright (c) 2013-2017 Petri Lehtinen <petri@digip.org>;
+             Copyright (c) 2018 Ludovic Fernandez
+  used       cube.mjs: the cubie model and face turns; twophase.mjs: the two-phase coordinates, move
+             and pruning tables and search
+
+cubejs's licence, word for word:
+
+Copyright (c) 2013-2017 Petri Lehtinen <petri@digip.org>
+Copyright (c) 2018 Ludovic Fernandez
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
