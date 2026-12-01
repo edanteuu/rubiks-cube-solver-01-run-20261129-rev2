@@ -1,9 +1,12 @@
 NOTICE
 
 This entry (MIT, see LICENSE) is a Rubik's Cube solver for make.fun's
-rubiks-cube-solver-01-run-20261129. Its driver, the multi-view search strategy (three axis
-relabellings x direct/inverse cube), the relabelling/inverse code and the solution verification in
-main.ts are original work for this entry.
+rubiks-cube-solver-01-run-20261129. Its driver in main.ts is original work for this entry: a two-pass solver that first takes a
+verified incumbent from the two-phase solver over six views (three axis relabellings x
+direct/inverse cube), then runs a resumable, node-budgeted improvement search per view
+(ascending phase-1 depth, exact distance-to-G1 ball to depth 7, corner-permutation and two
+extra exact phase-2 tables), verifying every candidate by replay before it replaces the
+incumbent. The relabelling/inverse code and the solution verification are also original.
 
 It reuses, under their MIT licence, the kit's two-phase solver files:
 
